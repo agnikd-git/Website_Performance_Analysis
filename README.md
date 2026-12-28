@@ -12,7 +12,7 @@ Using Pandas, SQL and Power BI, I developed an interactive dashboard to transfor
 
 ### Dashboard Preview
 
-![Website Review & Performance Dashboard](dashboard_screenshot.png)
+![PCN8 Website Performance Dashboard](<Power Bi/dashboard.png>)
 
 ## 2. Business Problem
 
@@ -53,7 +53,7 @@ The business is particularly interested in:
 
 ### 2. PostgreSQL – Data Analysis
 
-[View SQL Project Files](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY/tree/main/SQL)
+[View SQL Project Files](https://github.com/agnikd-git/Website_Performance_Analysis/tree/main/SQL)
 
 - Imported the cleaned dataset into PostgreSQL.
 - Created additional columns using SQL to support more detailed analysis.
@@ -64,7 +64,7 @@ The business is particularly interested in:
 
 ### 3. Power BI – Data Visualisation & Dashboard Development
 
-[View Power BI Project Files](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY/tree/main/PowerBI)
+[View Power BI Project Files](https://github.com/agnikd-git/Website_Performance_Analysis/tree/main/Power%20Bi)
 
 - Connected the analysed data to Power BI.
 - Created DAX measures for key performance indicators.
