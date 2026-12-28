@@ -12,7 +12,7 @@ Using Pandas, SQL and Power BI, I developed an interactive dashboard to transfor
 
 ### Dashboard Preview
 
-![PCN8 Website Performance Dashboard](<Website_analytics_dashboard.png>)
+![PCN8 Website Performance Dashboard](Power%20Bi/Website_analytics_dashboard.png)
 
 ## 2. Business Problem
 
