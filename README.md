@@ -25,7 +25,7 @@ The business is particularly interested in:
 - How long do visitors spend browsing the website?
 - How does website engagement vary across different days of the week?
 - How many visitors sign up for an account?
-- How many registered users download the mobile application?
+- How many registered users downloaded the mobile application?
 - Which age groups contribute the most website traffic?
 - How does website traffic and conversion activity change over time?
 
@@ -34,10 +34,8 @@ The business is particularly interested in:
 | Tool | Purpose |
 |---|---|
 | Python (Pandas) | Data cleaning and validation |
-| PostgreSQL | Data analysis and business queries |
-| Power BI | Dashboard development and visualisation |
-| DAX | Calculated measures and KPIs |
-| Power Query | Data transformation |
+| PostgreSQL | Data analysis and insights |
+| Power BI | Dashboard development, visualisation, DAX |
 
 ## 4. Project Workflow
 
@@ -45,7 +43,7 @@ The business is particularly interested in:
 
 [View Pandas Project Files](https://github.com/agnikd-git/Website_Performance_Analysis/tree/main/Pandas)
 
-- Imported and explored the raw website activity dataset.
+- Imported and explored the unprocessed website activity dataset.
 - Checked for missing values, duplicate records, and data inconsistencies.
 - Standardised data types and column formats.
 - Validated key fields and checked data quality.
@@ -77,7 +75,6 @@ The business is particularly interested in:
 Based on the dashboard analysis:
 
 - The website attracted approximately **25,000 unique users** during the reporting period.
-- Brazil represents the largest geographical contributor to website traffic.
 - Visitors viewed an average of approximately **5.72 pages per visit**.
 - Average visit duration was approximately **343 seconds**, indicating around 5.7 minutes of browsing time.
 - Website traffic declined between January and April, followed by a noticeable recovery in May.
@@ -89,6 +86,6 @@ Based on the dashboard analysis:
 
 This project demonstrates how website activity data can be transformed into an interactive performance dashboard that provides a clearer understanding of website traffic, audience behaviour, and user conversion.
 
-For PCN8, these insights can help identify its strongest audience segments, understand engagement patterns, and highlight opportunities to improve visitor-to-user conversion and overall website performance.
+For PCN8, these insights can help identify its strongest consumer segments, understand engagement patterns, and highlight opportunities to improve visitor-to-user conversion and overall website performance.
 
-Through this project, I applied an end-to-end data analytics workflow, combining Python for data preparation, SQL for business analysis, and Power BI for data visualisation.
+Through this project, I applied data analytics workflow, combining Python for data preparation, SQL for business analysis, and Power BI for data visualisation.
