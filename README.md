@@ -34,7 +34,7 @@ The business is particularly interested in:
 | Tool | Purpose |
 |---|---|
 | Python (Pandas) | Data cleaning and validation |
-| PostgreSQL | Data analysis and insights |
+| SQL | Data analysis and insights |
 | Power BI | Dashboard development, visualisation, DAX |
 
 ## 4. Project Workflow
@@ -49,11 +49,11 @@ The business is particularly interested in:
 - Validated key fields and checked data quality.
 - Prepared the cleaned dataset for SQL analysis.
 
-### 2. PostgreSQL – Data Analysis
+### 2. SQL – Data Analysis
 
 [View SQL Project Files](https://github.com/agnikd-git/Website_Performance_Analysis/tree/main/SQL)
 
-- Imported the cleaned dataset into PostgreSQL.
+- Imported the cleaned dataset into SQL.
 - Created additional columns using SQL to support more detailed analysis.
 - Used SQL queries, aggregations, filtering, and grouping to answer key business questions.
 - Analysed website traffic, user engagement, geographical distribution, and demographics.
