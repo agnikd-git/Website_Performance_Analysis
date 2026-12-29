@@ -43,7 +43,7 @@ The business is particularly interested in:
 
 ### 1. Python (Pandas) – Data Cleaning & Validation
 
-[View Pandas Project Files](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY/tree/main/Pandas)
+[View Pandas Project Files](https://github.com/agnikd-git/Website_Performance_Analysis/tree/main/Pandas)
 
 - Imported and explored the raw website activity dataset.
 - Checked for missing values, duplicate records, and data inconsistencies.
